@@ -1,2 +1,2 @@
-## Hi there 👋
-# I Don't know what i am doing
+# Hi there
+Not a Coder but a Screen And Media User, Good at photography and somewhat good at Videography
